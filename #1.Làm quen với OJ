@@ -71,29 +71,218 @@ public class Main{
     System.out.printf("%.3f", Math.cbrt(n));
   }
 }
+Bài 6. Hàm ceil, floor, round
+- Hàm ceil : làm tròn lên số nguyên gần nhất, floor: làm tròn xuống số nguyên gần nhất, round : làm tròn số
+nguyên phụ thuộc vào phần thập phân. Cho số thực X nhiệm vụ của bạn là sử dụng 3 hàm trên để tìm số
+nguyên nhỏ hơn gần X nhất, số nguyên lớn hơn gần X nhất, số nguyên gần X nhất.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    float x = sc.nextFloat();
+    System.out.println((long)Math.floor(x));
+    System.out.println((long)Math.ceil(x));
+    System.out.println(Math.round(x));
+  }
+}
+Bài 7. Chữ số cuối cùng và 2 chữ số cuối cùng
+- Cho nguyên dương N, bạn hãy sử dụng phép chia dư để lấy ra chữ số cuối cùng và 2 chữ số cuối cùng của N.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    System.out.println(n%10);
+    System.out.println(n%100);
+  }
+}
+Bài 8. Phép chia
+- Trong ngôn ngữ lập trình như C, C++, Java khi bạn sử dụng 2 số nguyên để chia cho nhau thì kết quả của phép
+chia đó chỉ dữ lại phần nguyên cho dủ bạn có để kết quả ở số thực nhưfloat hay double. Ví dụ a = 10, b = 3 thì
+phép chia a / b sẽ có kết quả là 3 thay vì 3.3333, để lấy được phần thập phân khi chia 2 số nguyên cho nhau
+bạn cần thực hiện ép kiểu a hoặc b, hoặc cả 2 và b sang dạng số thực trước khi chia. Ví dụ float c= (float) a/b
+thì khi đó c = 3.3333
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int b = sc.nextInt(), a = sc.nextInt();
+    System.out.println((long)a/b);
+    System.out.printf("%.2f", a * 1.0/b);
+  }
+}
+Bài 9. Xóa số
+- Cho số nguyên dương N có ít nhất 5 chữ số, nhiệm vụ của bạn là xóa đi 3 chữ số cuối cùng của N và in ra
+những chữ số còn lại. Ví dụ N = 12345 sau khi xóa đi 3 chữ số cuối cùng thì N = 12.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    long n = sc.nextLong();
+    System.out.println(n/1000);
+  }
+}
+Bài 10. Phép chia dư
+- Khi bạn chia dư 1 số cho số nguyên N thì số dư của phép chia đó sẽ là các số từ 0 tới N - 1. Ví dụ khi bạn chia
+cho 5 thì phép chia có số dư có thể là 0, 1, 2, 3, 4. Bài toán này yêu cầu các bạn nhập 2 số a và b sau đó tìm
+phép dư khi chia a cho b.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt(), b = sc.nextInt();
+    System.out.println(a % b);
+  }
+}
+Bài 11. Nhân chia
+- Cho số nguyên N hãy in ra kết quả của những phép toán sau : Dòng 1. In ra 2 lần số N, Dòng 2. In ra 10 lần số
+N, Dòng 3. In ra kết quả của phép chia nguyên của N với 2, Dòng 4. In ra kết quả của phép chia lấy phần thập
+phân của N với 2, in ra 3 chữ số phần thập phân.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    System.out.println(1L * 2 * n);
+    System.out.println(1L * 10 * n);
+    System.out.println(n / 2);
+    System.out.printf("%.3f", n * 1.0 / 2);
+  }
+}
+Bài 12. Hàm F(x, y)
+- Cho F(x, y) = 5*x+2* y + x * y, với x, y được nhập từ bàn phím hãy in ra kết quả của F(x, y). Mỗi khi tính toán
+kết quả phải chú ý tới giới hạn của bài toán, để xác định xem kết quả của bài toán sẽ nằm tới ngưỡng nào để
+lựa chọn kiểu dữ liệu cho phù hợp.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt(), y = sc.nextInt();
+    System.out.println(1L * 5 * x + 1L * 2 * y + 1L * x * y);
+  }
+}
+Bài 13. Lớn nhất, nhỏ nhất
+- Cho 4 số nguyên x, y, z, t. Như bạn đã biết, để tìm số lớn nhất và nhỏ nhất trong 2 số ta có thể sử dụnghàm
+max, min của thư viện math. Ngoài ra để tìm max, min của nhiều số bạn có thể sử dụng hàm max, min của
+thư viện, ví dụ để tìm max của a, b, c có thể dùng max({a, b, c}), chú ý đặt các biến vào trong ngoặc nhọn nều
+muốn tìm max, min của 3 số trở lên. Bài toán yêu cầu bạn tìm những số sau : Dòng 1 in ra số lớn hơn trong 2
+số x, y. Dòng 2 in ra số nhỏ hơn trong 2 số z, t. Dòng 3 in ra số lớn nhất trong 3 số x, y, z. Dòng 4 in ra số nhỏ
+nhất trong 4 ső x, y, z, t.
+-> trong java chỉ nhận 2 tham số 
+    + 3 tham số : println(Math.max(x, Math.max(y, z));
+    + 4 tham số : println(Math.min(Math.min(x, y), Math.min(z, t);  
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt(), y = sc.nextInt(), z = sc.nextInt(), t = sc.nextInt();
+    System.out.println(Math.max(x, y));
+    System.out.println(Math.min(z, t));
+    System.out.println(Math.max(x, Math.max(y, z)));
+    System.out.println(Math.min(Math.min(x, y), Math.min(z, t)));
+  }
+}
+Bài 14. Number in range
+- Cho 2 số a và b, nhiệm vụ của bạn là in ra số lượng số nguyên tính từ a đến b.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    long a = sc.nextLong(), b = sc.nextLong();
+    System.out.println(b - a + 1);
+  }
+}
+Bài 15. Mua vở
+- 28tech đi mua vở, anh ta có N đồng, mỗi quyền vở có giá X đồng. Hỏi anh ta mua được tối đa bao nhiêu quyền
+vở? Ví dụ anh ta có 15 đồng và mỗi quyền vở có giá 6 đồng thì anh ta mua được 2 quyến, vậy trong lập trình
+bạn tính như thế nào ?
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    long n = sc.nextLong(), x = sc.nextLong();
+    System.out.println("SO VO MUA DUOC LA : " + n / x + " !!!!!");
+  }
+}
+Bài 16. Cout
+- Bài tập này rất đơn giản, bạn được yêu cầu nhập vào 4 số x, y, z, t và in ra theo mẫu. Dòng 1: In ra x y, z, t mỗi
+số cách nhau 2 khoảng trằng. Dòng 2 in ra y, z,x, t mỗi số cách nhau 2 dấu gạch giữa. Dòng 3 in ra 2 * x, 3 *y.
+4*z, 5*t cách nhau 1 dẫu phấy. Dòng 4 in ra "KET THUC !!". Giữa các dòng có 1 dòng trống
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt(), y = sc.nextInt(), z = sc.nextInt(), t = sc.nextInt();
+    System.out.println(x + "  " + y + "  " + z + "  " + t);
+    System.out.println(y + "--" + z + "--" + x + "--" + t);
+    System.out.println(1L * 2 * x + "," + 1L * 3 * y + "," +1L * 4 * z + "," + 1L * 5 * t);
+    System.out.println("KET THUC !!");
+  }
+}
+Bài 17. Chu vi và diện tích HCN
+- Nhập vào chiếu dài và chiều rộng của HCN bạn hãy in ra chu vi và diện tích của HCN đó theo yêu cầu.
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt(), b = sc.nextInt();
+    int chuVi = 2 * (a + b);
+    long dienTich = 1L * a * b;
+    System.out.println("Chu vi HCN la : " + chuVi);
+    System.out.println("Dien tich HCN la : " + dienTich);
+  }
+}
+Bài 18. Hoán vị giá trị 2 số
+- Cho 2 số nguyên a, b bạn hãy hoán đối giá trị 2 số a và b sau đó tính giá trị biểu thức 128 * a +97* b + 1000 in
+ra màn hình
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int a = sc.nextInt(), b = sc.nextInt();
+    int tmp = a;
+    a = b;
+    b = tmp;
+    System.out.println(1L * 128 * a + 1L* 97 * b + 1000);
+  }
+}
+Bài 19. Phần thập phân
+- Cho số thực F, nhiệm vụ của bạn hãy in ra phần thực và phần nguyên của F
 
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    float f = sc.nextFloat();
+    int nguyen = (int)f;
+    System.out.println(nguyen);
+    System.out.printf("%.2f", f - nguyen);
+  }
+}
+Bài 20. Cout 2
+- Cho số N, bạn hãy in ra số N với 6 chữ số, nếu N không đủ 6 chữ số thì tiến hành chèn 0 và dấu # vào đầu cho
+đủ 6 chữ số.
 
-
-
-
-
-
-
-
-
-
-
-
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    System.out.printf("%06d\n", n);
+    String s = String.format("%6d", n);
+    System.out.println(s.replace(' ', '#'));
+  }
+}
