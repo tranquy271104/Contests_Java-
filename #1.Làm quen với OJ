@@ -1,0 +1,99 @@
+Bài 1. Print Hello World
+- Nhiệm vụ của bạn ở bài tập này rất đơn giản, bạn hãy nhập vào 1 số nguyên x và in ra 3 dòng : Dòng 1 là số x
+bạn vừa nhập từ bàn phím, Dòng 2 in ra dòng chữ "Hello World !" và dòng 3 in ra "28tech C++ programming!"
+
+import java.util.Scanner;
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt();
+    System.out.println(x);
+    System.out.println("Hello World !");
+    System.out.println("28tech C++ programming !");
+  }
+}
+Bài 2. Print number
+- Đề bài yêu cầu bạn nhập : Dòng 1 là số nguyên X, dòng 2 là số nguyên Y, dòng 3 là kí tự C, dòng 4 là số thực
+float F, dòng 5 là số thực double D. Nhiệm vụ của bạn là in ra 5 dòng. Dòng 1 in X, dòng 2 in Y, dòng 3 in C,
+dòng 4 in F với 2 số đằng sau dấu phẩy, dòng 5 in D với 9 số sau dẫu phấy.
+
+import java.util.Scanner;
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt();
+    long y = sc.nextLong();
+    char c = sc.next().charAt(0);
+    float f = sc.nextFloat();
+    double d = sc.nextDouble();
+    System.out.println(x);
+    System.out.println(y);
+    System.out.println(c);
+    System.out.printf("%.2f\n", f);
+    System.out.printf("%.9f", d);
+  }
+}
+Bài 3. Print expression
+- Cho 4 số X, Y, Z, T là số nguyên được nhập từ bàn phím. Bạn hãy in ra 3 dòng, dòng 1 lần lượt 4 số Y,Z,X,T mỗi
+số cách nhau một dấu phấy, dòng 2 in ra tồng 4 số, dòng 3 in ra giá trị của biểu thử X - Y + Z *T. (Chú ý giá trị
+của tích Z * T và giá trị của tổng 4 số có thể tràn kiểu dữ liệu int)
+
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt(), y = sc.nextInt(), z = sc.nextInt(), t = sc.nextInt();
+    System.out.println(y + "," + z + "," + x + "," + t);
+    System.out.println((long) x + y + z + t);
+    System.out.println(x - y + 1L * z * t);
+  }
+}
+Bài 4. Hàm pow
+- Cho 2 số x, y. Nhiệm vụ của bạn là tính x^y
+
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int x = sc.nextInt(), y = sc.nextInt();
+    System.out.println((long)Math.pow(x,y));
+  }
+}
+Bài 5. Hàm sqrt và cbrt
+- Cho số nguyên dương N, nhiệm vụ của bạn là tính căn bậc 2 và căn bậc 3 của N.
+
+import java.util.Scanner; 
+public class Main{
+  public static void main(String[] args){
+    Scanner sc = new Scanner(System.in);
+    int n = sc.nextInt();
+    System.out.printf("%.2f\n", Math.sqrt(n));
+    System.out.printf("%.3f", Math.cbrt(n));
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
